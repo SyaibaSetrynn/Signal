@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e502c213bd31544b94b552016218539, type: 3}
+  m_Name: BackgroundStory01
+  m_EditorClassIdentifier: 
+  dialogueID: BackgroundStory01
+  dialogueLines:
+  - text: "You\u2019ve long been known as the next to rise to Headquarters."
+    displayDuration: 1
+  - text: Everyone treats you with careful respect, and no one dares to interrupt
+      your quiet shifts.
+    displayDuration: 1
+  - text: "As usual, you scroll through the surveillance screens \u2014 frame after
+      frame of restless order."
+    displayDuration: 1
+  - text: In the midst of a minor riot, a single figure draws your attention.
+    displayDuration: 1
+  - text: He looks ordinary, yet your mind recalls the details instantly.
+    displayDuration: 1
+  lineInterval: 0.5

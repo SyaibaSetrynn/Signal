@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e502c213bd31544b94b552016218539, type: 3}
+  m_Name: Citizen01_Insert01
+  m_EditorClassIdentifier: 
+  dialogueID: Citizen01
+  dialogueLines:
+  - text: "Jason: Lucy, I suppose sometimes we have to admit \u2014 the countryside
+      breeds troublemakers."
+    displayDuration: 1
+  - text: "Lucy: Yeah. Ever since we opened the gates to take in refugees, there\u2019s
+      been constant riots outside. The army\u2019s had to deal with quite a few these
+      past few days."
+    displayDuration: 1
+  - text: 'Jason: Some qualified entrants were killed by mistake, too.'
+    displayDuration: 1
+  lineInterval: 0.5

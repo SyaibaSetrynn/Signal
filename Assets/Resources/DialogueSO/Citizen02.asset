@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e502c213bd31544b94b552016218539, type: 3}
+  m_Name: Citizen02
+  m_EditorClassIdentifier: 
+  dialogueID: Citizen02
+  dialogueLines:
+  - text: "Regarding the question everyone\u2019s been asking \u2014 how much food
+      remains in the government granaries."
+    displayDuration: 1
+  - text: "We\u2019ll be sending civilian representatives to visit the local authorities."
+    displayDuration: 1
+  - text: "You\u2019ll have an answer very soon."
+    displayDuration: 1
+  lineInterval: 0.5
